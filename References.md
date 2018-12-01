@@ -33,6 +33,8 @@ Feel free to message me with any corrections, dead links or cool articles that I
     + [4.1 Learning resources](#41-learning-resources)
     + [4.2 OpenGL talks](#42-opengl-talks)
     + [4.3 Specific OpenGL quirks/issues I've run into](#43-specific-opengl-quirks-issues-i-ve-run-into)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 # 1.0 Computer Graphics Techniques
 ### 1.1 Shading Algorithm Overviews
 * [Clustered Shading vs Deferred Shading by Matias](http://www.yosoygames.com.ar/wp/2016/11/clustered-forward-vs-deferred-shading/)
