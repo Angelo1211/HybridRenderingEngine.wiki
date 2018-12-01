@@ -9,12 +9,39 @@ Feel free to message me with any corrections, dead links or cool articles that I
 
 # 1.0 Computer Graphics Techniques
 ### 1.1 Shading Algorithm Overviews
+* [Clustered Shading vs Deferred Shading by Matias](http://www.yosoygames.com.ar/wp/2016/11/clustered-forward-vs-deferred-shading/)
+* [Tiled Forward Shading links by Aras Pranckevičius](https://aras-p.info/blog/2012/03/27/tiled-forward-shading-links/)
+* [The real time rendering Continuum by Angelo Pesce](http://c0de517e.blogspot.com/2016/08/the-real-time-rendering-continuum.html)
+
+
 
 ### 1.2 Deferred Shading
+* [Rendering in Battlefield 3 by Johan Andersson](https://www.slideshare.net/DICEStudio/directx-11-rendering-in-battlefield-3)
+* [Screen-space classification for efficient deferred shading by Seong Min In](https://www.slideshare.net/kyruie/geg2-4-screenspace-classification-for-efficient-deferred-shading)
+* [Great stackoverflow answer as to what are the benefits of deferred rendeering by Neverender](https://gamedev.stackexchange.com/questions/74/what-is-deferred-rendering)
+* [Lighting Alpha Objects in Deferred Rendering Environments by Kostas Anagnostou](https://interplayoflight.wordpress.com/2013/09/24/lighting-alpha-objects-in-deferred-rendering-contexts/)
+
 
 ### 1.3 Cluster Forward Rendering
+* [Efficient Real time shading with Many lights](https://www.zora.uzh.ch/id/eprint/107598/1/a11-olsson.pdf)
+* [Clustered Shading in the wild by Ola Olsson](http://efficientshading.com/blog/)
+* [Clustered Deferred and Forward Shading by Ola Olsson, Markus Billeter and Ulf Assarsson](http://www.cse.chalmers.se/~uffe/clustered_shading_preprint.pdf)
+* [Volume Tiled Forward Shading by Jeremiah Van Oosten](https://www.3dgep.com/volume-tiled-forward-shading/)
+* [Doom(2016) - Graphics Study by Adrian Courreges](http://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)
+* [The devil is in the details id Tech666 by Tiago Sousa and Jean Geffroy](https://www.slideshare.net/TiagoAlexSousa/siggraph2016-the-devil-is-in-the-details-idtech-666)
+* [Practical Clustered Shading by Emil Persson](http://www.humus.name/Articles/PracticalClusteredShading.pdf)
+* [The rendering Technology of Detroit: Become Human by Ronan Marchalot](https://www.gdcvault.com/play/1025420/Cluster-Forward-Rendering-and-Anti)
+
+
 
 ### 1.4 General Purpose learning Resources
+* [Learn OpenGL](https://learnopengl.com/Introduction)
+* [Real Time Rendering 4th edition](http://www.realtimerendering.com/blog/)
+* [HandMade Hero by Casey Muratori](https://handmadehero.org/watch)
+* [TinyRenderer](https://github.com/ssloy/tinyrenderer/wiki)
+* [Modern OpenGL Tutorials](http://ogldev.atspace.co.uk/index.html)
+* [Stanford CS248: Interactive Computer Graphics](http://graphics.stanford.edu/courses/cs248-18-spring/)
+* [ScratchaPixel](https://www.scratchapixel.com/index.php?redirect)
 
 ### 1.5 Image Based Lighting
 * [Hammersley Points on the Hemisphere by Holger Dammertz](http://holger.dammertz.org/stuff/notes_HammersleyOnHemisphere.html)
@@ -117,7 +144,7 @@ Optimizations and Best Practices by Eric Young](http://on-demand.gputechconf.com
 
 
 ### 2.4 Shader Debugging
-* [**Renderdoc** by Baldur Karlsson](https://github.com/baldurk/renderdoc) M.V.P. if I ever win an oscar it'll get a shoutout
+* [**Renderdoc** by Baldur Karlsson](https://github.com/baldurk/renderdoc) If I ever win an Oscar Renderdoc gets thanked first.
 * [Shader Playground by Tim jones](http://shader-playground.timjones.io/)
 * [Code XL by amd](https://gpuopen.com/compute-product/codexl/)
 
