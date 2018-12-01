@@ -32,7 +32,7 @@ Feel free to message me with any corrections, dead links or cool articles that I
 ## 3.3 Date Oriented Design
 ## 3.3 Handmade Hero 
 
-## 4.0 OpenGL
+# 4.0 OpenGL
 ## 4.1 Learning resources
 ## 4.2 OpenGL talks
 ## 4.3 Specific OpenGL quirks/issues
