@@ -6,7 +6,34 @@ Feel free to message me with any corrections, dead links or cool articles that I
 
 ***
 # Table of contents
-
+- [Table of contents](#table-of-contents)
+- [1.0 Computer Graphics Techniques](#10-computer-graphics-techniques)
+    + [1.1 Shading Algorithm Overviews](#11-shading-algorithm-overviews)
+    + [1.2 Deferred Shading](#12-deferred-shading)
+    + [1.3 Cluster Forward Rendering](#13-cluster-forward-rendering)
+    + [1.4 General Purpose learning Resources](#14-general-purpose-learning-resources)
+    + [1.5 Image Based Lighting](#15-image-based-lighting)
+    + [1.6 Physically Based Rendering](#16-physically-based-rendering)
+    + [1.7 Shadow Mapping](#17-shadow-mapping)
+    + [1.8 Normal Mapping](#18-normal-mapping)
+    + [1.9 ZBuffer](#19-zbuffer)
+    + [1.10 High Dynamic Range (HDR)](#110-high-dynamic-range--hdr-)
+    + [1.11 Screen Space Ambient Occlusion](#111-screen-space-ambient-occlusion)
+    + [1.12 Screen Space Reflections](#112-screen-space-reflections)
+    + [1.13 Screen Space Pixel Shaders](#113-screen-space-pixel-shaders)
+    + [1.14 Global Illumination](#114-global-illumination)
+- [2.0 GPU Programming and Parallel Computer Architectures](#20-gpu-programming-and-parallel-computer-architectures)
+    + [2.1 Understanding Parallelism](#21-understanding-parallelism)
+    + [2.2 Compute Shaders](#22-compute-shaders)
+    + [2.3 GPU architecture](#23-gpu-architecture)
+    + [2.4 Shader Debugging](#24-shader-debugging)
+- [3.0 Software Development](#30-software-development)
+    + [3.1 SDL2](#31-sdl2)
+    + [3.2 Data Oriented Design](#32-data-oriented-design)
+- [4.0 OpenGL](#40-opengl)
+    + [4.1 Learning resources](#41-learning-resources)
+    + [4.2 OpenGL talks](#42-opengl-talks)
+    + [4.3 Specific OpenGL quirks/issues I've run into](#43-specific-opengl-quirks-issues-i-ve-run-into)
 # 1.0 Computer Graphics Techniques
 ### 1.1 Shading Algorithm Overviews
 * [Clustered Shading vs Deferred Shading by Matias](http://www.yosoygames.com.ar/wp/2016/11/clustered-forward-vs-deferred-shading/)
