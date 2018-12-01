@@ -27,8 +27,15 @@ Feel free to message me with any corrections, dead links or cool articles that I
 
 ### 1.9 ZBuffer
 * [Position from depth by MJP](https://mynameismjp.wordpress.com/2010/09/05/position-from-depth-3/)
+* [Useful bug fixing thread in Opengl discussion boards](https://www.opengl.org/discussion_boards/showthread.php/200011-Cannot-read-from-depth-buffer-in-FS)
+* [Attack of the Depth buffer by MJP](https://mynameismjp.wordpress.com/2010/03/22/attack-of-the-depth-buffer/)
+* [Thread that fixed the most maddening bug ever.](https://stackoverflow.com/questions/46914862/z-fighting-after-depth-prepass-on-gtx-980)
 
 ### 1.10 High Dynamic Range (HDR)
+* [Uncharted 2: HDR Lighting by John Hable](https://www.slideshare.net/ozlael/hable-john-uncharted2-hdr-lighting)
+* [Does HDR rendering have any benefits if bloom won't be applied? answer by Nathan Reed](https://gamedev.stackexchange.com/questions/62836/does-hdr-rendering-have-any-benefits-if-bloom-wont-be-applied)
+* [OpenGL, srgb and gamma correction by derhass](https://stackoverflow.com/questions/46113577/does-opengl-framebuffer-blitting-take-into-account-gamma-correction-when-enabled)
+* [Color banding issues- Reddit thread](https://www.reddit.com/r/gamedev/comments/3b9oau/color_banding_question/)
 
 ### 1.11 Screen Space Ambient Occlusion
 * [SSAO tutorial by John Chapman](http://john-chapman-graphics.blogspot.com/2013/01/ssao-tutorial.html)
