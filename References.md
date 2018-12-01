@@ -31,16 +31,23 @@ Feel free to message me with any corrections, dead links or cool articles that I
 ### 1.11 Screen Space Ambient Occlusion
 
 ### 1.12 Screen Space Reflections
+* [Screen Space Reflections by ?(let me know!)](http://www.cse.chalmers.se/edu/course/TDA361/Advanced%20Computer%20Graphics/Screen-space%20reflections.pdf)
+* [Stochastic Screen-space Reflections by Tomasz Stachowiak](https://www.ea.com/frostbite/news/stochastic-screen-space-reflections)
+* [The future of screenspace reflections by Bart Wronski](https://bartwronski.com/2014/01/25/the-future-of-screenspace-reflections/)
 
 ### 1.13 Screen Space Pixel Shaders
+* [Shadertoy](https://www.shadertoy.com/)
+* [The book of Shaders by Patricio Gonzalez Vivo](https://thebookofshaders.com/)
+* [shaderific](http://www.shaderific.com/)
 
 ### 1.14 Global Illumination
 * [Global Illumination and Path Tracing by scratchapixel](https://www.scratchapixel.com/lessons/3d-basic-rendering/global-illumination-path-tracing/introduction-global-illumination-path-tracing)
 * [Modern Foundations of Light Transport Simulation
 by Christian Lessig](http://isgwww.cs.uni-magdeburg.de/graphics/projects/dissertation/)
 * [Global illumination using photon ray splatting](http://people.mpi-inf.mpg.de/alumni/d4/2016/rherzog/Papers/herzog07report.pdf)
-* [Interactive Indirect Illumination Using Voxel Cone Tracing by Cyril Crassin et. al](https://research.nvidia.com/sites/default/files/pubs/2011-09_Interactive-Indirect-Illumination/GIVoxels-pg2011-authors.pdf)
+* [Interactive Indirect Illumination Using Voxel Cone Tracing by Cyril Crassin Et al.](https://research.nvidia.com/sites/default/files/pubs/2011-09_Interactive-Indirect-Illumination/GIVoxels-pg2011-authors.pdf)
 * [SG SERIES PART 1: A BRIEF (AND INCOMPLETE) HISTORY OF BAKED LIGHTING REPRESENTATIONS by MJP](https://mynameismjp.wordpress.com/2016/10/09/sg-series-part-1-a-brief-and-incomplete-history-of-baked-lighting-representations/)
+* [Real-Time Global Illumination using Precomputed Light Field Probes by McGuire Et al.](http://casual-effects.com/research/McGuire2017LightField/McGuire2017LightField.pdf)
 
 
 #  2.0 GPU Programming and Parallel Computer Architectures
