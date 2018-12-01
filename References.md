@@ -24,11 +24,20 @@ Feel free to message me with any corrections, dead links or cool articles that I
 
 ### 1.8 Normal Mapping
 
+
 ### 1.9 ZBuffer
+* [Position from depth by MJP](https://mynameismjp.wordpress.com/2010/09/05/position-from-depth-3/)
 
 ### 1.10 High Dynamic Range (HDR)
 
 ### 1.11 Screen Space Ambient Occlusion
+* [SSAO tutorial by John Chapman](http://john-chapman-graphics.blogspot.com/2013/01/ssao-tutorial.html)
+* [Compact Normal Storage by Aras Pranckevičius](https://aras-p.info/texts/CompactNormalStorage.html)
+* [Applying SSAO to screens](https://electronicmeteor.wordpress.com/2011/12/26/applying-ssao-to-scenes/)
+* [SSAO by Íñigo Quilez](https://iquilezles.org/www/articles/ssao/ssao.htm)
+* [Blending vs Texture Sampling by EnoughTea](https://gamedev.stackexchange.com/questions/97464/blending-vs-texture-sampling)
+* [How is screen space ambient occlusion implemented by Nathan Reed](https://computergraphics.stackexchange.com/questions/376/how-is-screen-space-ambient-occlusion-implemented)
+* [A simple and Practical approach to SSAO by Jose Maria Mendez](https://www.gamedev.net/articles/programming/graphics/a-simple-and-practical-approach-to-ssao-r2753)
 
 ### 1.12 Screen Space Reflections
 * [Screen Space Reflections by ?(let me know!)](http://www.cse.chalmers.se/edu/course/TDA361/Advanced%20Computer%20Graphics/Screen-space%20reflections.pdf)
