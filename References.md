@@ -26,11 +26,22 @@ Feel free to message me with any corrections, dead links or cool articles that I
 ## 2.1 Understanding Parallelism
 ## 2.2 Compute Shaders
 ## 2.3 GPU architecture
+## 2.4 Shader Debugging
+[Shader Playground by Tim jones](http://shader-playground.timjones.io/)
 
 #  3.0 Software Development
-## 3.1 Hardware abstraction Layers
-## 3.2 Shader Debugging
-## 3.3 Date Oriented Design
+## 3.1 SDL2
+* [OpenGL using SDL2 by Olevegard](http://headerphile.com/sdl2/opengl-part-1-sdl-opengl-awesome/)
+* [Multiple Keypressese in SDL2](https://stackoverflow.com/questions/1252976/how-to-handle-multiple-keypresses-at-once-with-sdl)
+* [Key Repeat delay fix](https://stackoverflow.com/questions/21311824/sdl2-key-repeat-delay)
+* [Creating an OpenGL 4.5 context using SDL2 and Glad by BCMPINC](https://bcmpinc.wordpress.com/2015/08/18/creating-an-opengl-4-5-context-using-sdl2-and-glad/)
+
+## 3.2 Data Oriented Design
+* [CppCon 2014:"Data-Oriented Design and C++" -  Mike Acton](https://youtu.be/rX0ItVEVjHc)
+* [How I doubled the speed of my game by giving up on c++ - Chris Parsons](http://chrismdp.com/2015/04/how-i-doubled-the-speed-of-my-game-by-giving-up-on-c-plus-plus/)
+* [code::dive conference 2014 - Scott Meyers: Cpu Caches and Why You Care](https://www.youtube.com/watch?v=WDIkqP4JbkE)
+
+
 
 # 4.0 OpenGL
 ## 4.1 Learning resources
