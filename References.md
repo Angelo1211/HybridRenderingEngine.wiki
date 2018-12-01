@@ -23,7 +23,10 @@ Feel free to message me with any corrections, dead links or cool articles that I
 ### 1.7 Shadow Mapping
 
 ### 1.8 Normal Mapping
-
+* [Frame analysis of the sponza model, helped me see if my normals were generated correctly](https://blogs.igalia.com/itoral/2018/04/17/frame-analysis-of-a-rendering-of-the-sponza-model/)
+* [Normal Map online generation](http://cpetry.github.io/NormalMap-Online/)
+* [Normal mapping techniques for hte mathematically uninclined by Robert Basler](https://www.gamasutra.com/blogs/RobertBasler/20131122/205462/Three_Normal_Mapping_Techniques_Explained_For_the_Mathematically_Uninclined.php?print=1)
+* [A reference picture of normal mapping for sponza](http://p-engine.blogspot.com/2012/03/quick-word-on-normal-mapping.html)
 
 ### 1.9 ZBuffer
 * [Position from depth by MJP](https://mynameismjp.wordpress.com/2010/09/05/position-from-depth-3/)
