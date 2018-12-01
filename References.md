@@ -8,19 +8,40 @@ Feel free to message me with any corrections, dead links or cool articles that I
 # Table of contents
 
 # 1.0 Computer Graphics Techniques
-## 1.1 Shading Algorithm Overviews
-## 1.2 Cluster Forward Rendering
-## 1.3 General Purpose learning Resources
-## 1.4 Image Based Lighting
-## 1.3 Physically Based Rendering
-## 1.4 Shadow Mapping
-## 1.5 Normal Mapping
-## 1.6 ZBuffer
-## 1.7 High Dynamic Range (HDR)
-## 1.8 Screen Space Ambient Occlusion
-## 1.9 Screen Space Reflections
-## 1.10 Global Illumination
-## 1.11 Screen Space Pixel Shaders
+### 1.1 Shading Algorithm Overviews
+
+### 1.2 Deferred Shading
+
+### 1.3 Cluster Forward Rendering
+
+### 1.4 General Purpose learning Resources
+
+### 1.5 Image Based Lighting
+
+### 1.6 Physically Based Rendering
+
+### 1.7 Shadow Mapping
+
+### 1.8 Normal Mapping
+
+### 1.9 ZBuffer
+
+### 1.10 High Dynamic Range (HDR)
+
+### 1.11 Screen Space Ambient Occlusion
+
+### 1.12 Screen Space Reflections
+
+### 1.13 Screen Space Pixel Shaders
+
+### 1.14 Global Illumination
+* [Global Illumination and Path Tracing by scratchapixel](https://www.scratchapixel.com/lessons/3d-basic-rendering/global-illumination-path-tracing/introduction-global-illumination-path-tracing)
+* [Modern Foundations of Light Transport Simulation
+by Christian Lessig](http://isgwww.cs.uni-magdeburg.de/graphics/projects/dissertation/)
+* [Global illumination using photon ray splatting](http://people.mpi-inf.mpg.de/alumni/d4/2016/rherzog/Papers/herzog07report.pdf)
+* [Interactive Indirect Illumination Using Voxel Cone Tracing by Cyril Crassin et. al](https://research.nvidia.com/sites/default/files/pubs/2011-09_Interactive-Indirect-Illumination/GIVoxels-pg2011-authors.pdf)
+* [SG SERIES PART 1: A BRIEF (AND INCOMPLETE) HISTORY OF BAKED LIGHTING REPRESENTATIONS by MJP](https://mynameismjp.wordpress.com/2016/10/09/sg-series-part-1-a-brief-and-incomplete-history-of-baked-lighting-representations/)
+
 
 #  2.0 GPU Programming and Parallel Computer Architectures
 ### 2.1 Understanding Parallelism
