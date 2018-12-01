@@ -17,10 +17,30 @@ Feel free to message me with any corrections, dead links or cool articles that I
 ### 1.4 General Purpose learning Resources
 
 ### 1.5 Image Based Lighting
+* [Hammersley Points on the Hemisphere by Holger Dammertz](http://holger.dammertz.org/stuff/notes_HammersleyOnHemisphere.html)
+* [Localized - IBL Implementation by Chosker](https://forums.unrealengine.com/development-discussion/rendering/1493669-localized-ibl-implementation)
+* [Image Based Lighting GPU GEMS by Kevin Bjorke](http://developer.download.nvidia.com/books/HTML/gpugems/gpugems_ch19.html)
+* [Mathematical Foundations of Monte Carlo Methods](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/monte-carlo-methods-mathematical-foundations)
 
 ### 1.6 Physically Based Rendering
+* [Introduction to "Physically Based Shading in Theory and Practice" by Naty Hoffman](https://www.youtube.com/watch?v=j-A0mwsJRmk&t=1s)
+* [Moving Frostbite to PBR 3.0 by Sebastien Lagarde](https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf) 
+* [Real Shading in Unreal engine 4 by Brian Karis](https://blog.selfshadow.com/publications/s2013-shading-course/karis/s2013_pbs_epic_notes_v2.pdf)
+* [Physically Based Rendering: From Theory to implementation by Matt Pharr, Wenzel Jakob and Greg Humphreys.](http://www.pbr-book.org/) So good it literally won an oscar!
+
+
+
 
 ### 1.7 Shadow Mapping
+* [Soft Shadow Mapping by Florian Boesch](http://codeflow.org/entries/2013/feb/15/soft-shadow-mapping/)
+* [Contact-hardening Soft Shadows Made Fast by Wojciech Sterna](https://www.gamedev.net/articles/programming/graphics/contact-hardening-soft-shadows-made-fast-r4906/)
+* [Deferred Rendering Shadow Mapping by codinglabs](http://www.codinglabs.net/tutorial_opengl_deferred_rendering_shadow_mapping.aspx)
+* [Using texture Atlases by David Rosen](http://blog.wolfire.com/2010/03/Using-texture-atlases)
+* [What is the best way to handle multiple point lights and shadow maps reddit thread](https://www.reddit.com/r/opengl/comments/7yl8qu/what_is_the_best_way_to_handle_multiple_point/)
+* [D3D11 sample app that demonstrates several techniques for rendering real-time shadow maps by MJP](https://github.com/TheRealMJP/Shadows)
+* [The Witness Graphics Tech: Shadow Maps by Jonathan Blow](http://the-witness.net/news/2010/04/graphics-tech-shadow-maps-part-2-save-25-texture-memory-and-possibly-much-more/)
+* [Improved shadows using dithering and temporal supersampling by Alexandre Pestana](http://www.alexandre-pestana.com/shadows-using-dithering-and-temporal-supersampling/)
+
 
 ### 1.8 Normal Mapping
 * [Frame analysis of the sponza model, helped me see if my normals were generated correctly](https://blogs.igalia.com/itoral/2018/04/17/frame-analysis-of-a-rendering-of-the-sponza-model/)
