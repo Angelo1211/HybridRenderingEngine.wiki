@@ -48,6 +48,7 @@ Feel free to message me with any corrections, dead links or cool articles that I
 * [Screen-space classification for efficient deferred shading by Seong Min In](https://www.slideshare.net/kyruie/geg2-4-screenspace-classification-for-efficient-deferred-shading)
 * [Great stackoverflow answer as to what are the benefits of deferred rendeering by Neverender](https://gamedev.stackexchange.com/questions/74/what-is-deferred-rendering)
 * [Lighting Alpha Objects in Deferred Rendering Environments by Kostas Anagnostou](https://interplayoflight.wordpress.com/2013/09/24/lighting-alpha-objects-in-deferred-rendering-contexts/)
+* [Forward vs Deferred vs Forward+ Rendering with DirectX 11 by Jeremiah Van Oosten](https://www.3dgep.com/forward-plus/)
 
 
 ### 1.3 Cluster Forward Rendering
