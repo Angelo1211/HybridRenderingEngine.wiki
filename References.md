@@ -6,7 +6,6 @@ Feel free to message me with any corrections, dead links or cool articles that I
 
 ***
 # Table of contents
-- [Table of contents](#table-of-contents)
 - [1.0 Computer Graphics Techniques](#10-computer-graphics-techniques)
     + [1.1 Shading Algorithm Overviews](#11-shading-algorithm-overviews)
     + [1.2 Deferred Shading](#12-deferred-shading)
