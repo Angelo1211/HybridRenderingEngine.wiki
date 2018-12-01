@@ -20,6 +20,7 @@ Feel free to message me with any corrections, dead links or cool articles that I
 ## 1.8 Screen Space Ambient Occlusion
 ## 1.9 Screen Space Reflections
 ## 1.10 Global Illumination
+## 1.11 Screen Space Pixel Shaders
 
 #  2.0 GPU Programming and Parallel Computer Architectures
 ## 2.1 Understanding Parallelism
@@ -34,7 +35,12 @@ Feel free to message me with any corrections, dead links or cool articles that I
 
 # 4.0 OpenGL
 ## 4.1 Learning resources
+* 
 ## 4.2 OpenGL talks
+* [Beyond Porting: how modern OpenGL can Radically Reduce Driver Overhead](http://media.steampowered.com/apps/steamdevdays/slides/beyondporting.pdf)
+* [Beyond Porting (video version) by Cass Everitt & John McDonald ](https://www.youtube.com/watch?v=-bCeNzgiJ8I)
 ## 4.3 Specific OpenGL quirks/issues
+* [Moving Your Games to OpenGL by Rich Geldreich, Dan Ginsburg, Peter Lohrmann, Jason Mitchell](https://www.youtube.com/watch?v=45O7WTc6k2Y)
+
 
 
