@@ -29,18 +29,35 @@ Feel free to message me with any corrections, dead links or cool articles that I
 
 #  3.0 Software Development
 ## 3.1 Hardware abstraction Layers
-## 3.2 SIMD
+## 3.2 Shader Debugging
 ## 3.3 Date Oriented Design
-## 3.3 Handmade Hero 
 
 # 4.0 OpenGL
 ## 4.1 Learning resources
-* 
+* [Starting with OpenGL 4.5 by BCMPINC](https://bcmpinc.wordpress.com/2015/08/15/starting-with-opengl-4-5/)
+* [OpenGL Renderer Design by Nicolas Guillemot](https://nlguillemot.wordpress.com/2016/11/18/opengl-renderer-design/)
+* [Learn OpenGL by Joey de Vries](https://learnopengl.com/Introduction)
+* [OpenGL tutorials](http://www.opengl-tutorial.org/)
+* [Modern OpenGL Tutorials](http://ogldev.atspace.co.uk/index.html)
+* [OpenGL Shading Language Specification](https://www.khronos.org/registry/OpenGL/specs/gl/GLSLangSpec.4.50.pdf)
+* [Handmade Hero by Casey Muratori](https://handmadehero.org/)
+
 ## 4.2 OpenGL talks
 * [Beyond Porting: how modern OpenGL can Radically Reduce Driver Overhead](http://media.steampowered.com/apps/steamdevdays/slides/beyondporting.pdf)
 * [Beyond Porting (video version) by Cass Everitt & John McDonald ](https://www.youtube.com/watch?v=-bCeNzgiJ8I)
-## 4.3 Specific OpenGL quirks/issues
 * [Moving Your Games to OpenGL by Rich Geldreich, Dan Ginsburg, Peter Lohrmann, Jason Mitchell](https://www.youtube.com/watch?v=45O7WTc6k2Y)
+
+## 4.3 Specific OpenGL quirks/issues I've run into
+* [Common OpenGL mistakes](https://www.khronos.org/opengl/wiki/Common_Mistakes)
+* [Read & Draw buffer bugs](https://stackoverflow.com/questions/17691702/does-glblitframebuffer-copy-all-color-attachments-if-gl-color-buffer-bit-mask-is)
+* [Blending vs texture Sampling](https://gamedev.stackexchange.com/questions/97464/blending-vs-texture-sampling)
+* [OpenGL texture orientation when cubemapping]( https://stackoverflow.com/questions/33769539/what-is-the-reason-for-opengl-rotated-textures-when-cube-mapping)
+* [When should you use sampler2DShadow and shadow2D](https://stackoverflow.com/questions/22419682/glsl-sampler2dshadow-and-shadow2d-clarification)
+* [When to call glEnable Framebuffer SRGB?](https://stackoverflow.com/questions/11386199/when-to-call-glenablegl-framebuffer-srgb)
+
+
+
+
 
 
 
