@@ -23,28 +23,53 @@ Feel free to message me with any corrections, dead links or cool articles that I
 ## 1.11 Screen Space Pixel Shaders
 
 #  2.0 GPU Programming and Parallel Computer Architectures
-## 2.1 Understanding Parallelism
-## 2.2 Compute Shaders
-## 2.3 GPU architecture
-## 2.4 Shader Debugging
-[Shader Playground by Tim jones](http://shader-playground.timjones.io/)
+### 2.1 Understanding Parallelism
+* [Parallel Computer Architecture and Programming by Prof. Kayvon Fatahalian](http://15418.courses.cs.cmu.edu/tsinghua2017/)
+* [Intro to Parallel Programming](https://www.youtube.com/watch?v=F620ommtjqk&index=2&list=PLGvfHSgImk4aweyWlhBXNF6XISY3um82_&t=0s)
+* [Scientific Computation by Prof. Will French](https://sc3260s17.github.io/)
+
+### 2.2 Compute Shaders
+* [Render Hell – Book II by Simon](https://simonschreibt.de/gat/renderhell-book2/)
+* [Compute Shaders: Optimize your engine using compute / Lou Kramer, AMD ](https://www.youtube.com/watch?time_continue=2&v=0DLOJPSxJEg)
+* [Optimizing GPU occupancy and resource usage with large thread groups by Sebastian Aaltonen](https://gpuopen.com/optimizing-gpu-occupancy-resource-usage-large-thread-groups/)
+* [Compute shaders by Christian Hafner](https://www.cg.tuwien.ac.at/courses/Realtime/repetitorium/VU.WS.2014/rtr_rep_2014_ComputeShader.pdf)
+* [Introduction to Compute Shaders by Anteru](https://anteru.net/blog/2018/intro-to-compute-shaders/index.html)
+* [It's More Fun to Compute
+An Introduction to Compute Shaders by Anton Gerdelan](http://antongerdelan.net/opengl/compute.html)
+* [How to teach and use Compute shaders by Mike Bailey](https://www.khronos.org/assets/uploads/developers/library/2014-siggraph-bof/KITE-BOF_Aug14.pdf)
+* [DirectCompute
+Optimizations and Best Practices by Eric Young](http://on-demand.gputechconf.com/gtc/2010/presentations/S12312-DirectCompute-Pre-Conference-Tutorial.pdf)
+* [GPU Performance Analysis and Optimization by Paulius Micikevicius](http://on-demand.gputechconf.com/gtc/2012/presentations/S0514-GTC2012-GPU-Performance-Analysis.pdf)
+* [Scalarization and wave intrinsics by Kostas Anagnostou](https://twitter.com/KostasAAA/status/1063075770761916416)
+
+### 2.3 GPU architecture
+* [Life of a triangle](https://developer.nvidia.com/content/life-triangle-nvidias-logical-pipeline)
+* [Nvidia Turing CPU architecture](https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf_)
+* [A trip through the Graphics Pipeline 2011 - Fabian Giesen](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
+* [OpenGL Rendering Pipeline -  Song Ho Ahn ](http://www.songho.ca/opengl/gl_pipeline.html)
+
+
+### 2.4 Shader Debugging
+* [**Renderdoc** by Baldur Karlsson](https://github.com/baldurk/renderdoc) M.V.P. if I ever win an oscar it'll get a shoutout
+* [Shader Playground by Tim jones](http://shader-playground.timjones.io/)
+* [Code XL by amd](https://gpuopen.com/compute-product/codexl/)
 
 #  3.0 Software Development
-## 3.1 SDL2
+### 3.1 SDL2
 * [OpenGL using SDL2 by Olevegard](http://headerphile.com/sdl2/opengl-part-1-sdl-opengl-awesome/)
 * [Multiple Keypressese in SDL2](https://stackoverflow.com/questions/1252976/how-to-handle-multiple-keypresses-at-once-with-sdl)
 * [Key Repeat delay fix](https://stackoverflow.com/questions/21311824/sdl2-key-repeat-delay)
 * [Creating an OpenGL 4.5 context using SDL2 and Glad by BCMPINC](https://bcmpinc.wordpress.com/2015/08/18/creating-an-opengl-4-5-context-using-sdl2-and-glad/)
 
-## 3.2 Data Oriented Design
+### 3.2 Data Oriented Design
 * [CppCon 2014:"Data-Oriented Design and C++" -  Mike Acton](https://youtu.be/rX0ItVEVjHc)
 * [How I doubled the speed of my game by giving up on c++ - Chris Parsons](http://chrismdp.com/2015/04/how-i-doubled-the-speed-of-my-game-by-giving-up-on-c-plus-plus/)
 * [code::dive conference 2014 - Scott Meyers: Cpu Caches and Why You Care](https://www.youtube.com/watch?v=WDIkqP4JbkE)
-
+* [Data-Oriented Design (Or Why You Might Be Shooting Yourself in The Foot With OOP) by Noel llopis](http://gamesfromwithin.com/data-oriented-design)
 
 
 # 4.0 OpenGL
-## 4.1 Learning resources
+### 4.1 Learning resources
 * [Starting with OpenGL 4.5 by BCMPINC](https://bcmpinc.wordpress.com/2015/08/15/starting-with-opengl-4-5/)
 * [OpenGL Renderer Design by Nicolas Guillemot](https://nlguillemot.wordpress.com/2016/11/18/opengl-renderer-design/)
 * [Learn OpenGL by Joey de Vries](https://learnopengl.com/Introduction)
@@ -53,12 +78,12 @@ Feel free to message me with any corrections, dead links or cool articles that I
 * [OpenGL Shading Language Specification](https://www.khronos.org/registry/OpenGL/specs/gl/GLSLangSpec.4.50.pdf)
 * [Handmade Hero by Casey Muratori](https://handmadehero.org/)
 
-## 4.2 OpenGL talks
+### 4.2 OpenGL talks
 * [Beyond Porting: how modern OpenGL can Radically Reduce Driver Overhead](http://media.steampowered.com/apps/steamdevdays/slides/beyondporting.pdf)
 * [Beyond Porting (video version) by Cass Everitt & John McDonald ](https://www.youtube.com/watch?v=-bCeNzgiJ8I)
 * [Moving Your Games to OpenGL by Rich Geldreich, Dan Ginsburg, Peter Lohrmann, Jason Mitchell](https://www.youtube.com/watch?v=45O7WTc6k2Y)
 
-## 4.3 Specific OpenGL quirks/issues I've run into
+### 4.3 Specific OpenGL quirks/issues I've run into
 * [Common OpenGL mistakes](https://www.khronos.org/opengl/wiki/Common_Mistakes)
 * [Read & Draw buffer bugs](https://stackoverflow.com/questions/17691702/does-glblitframebuffer-copy-all-color-attachments-if-gl-color-buffer-bit-mask-is)
 * [Blending vs texture Sampling](https://gamedev.stackexchange.com/questions/97464/blending-vs-texture-sampling)
