@@ -61,6 +61,7 @@ Feel free to message me with any corrections, dead links or cool articles that I
 * [Practical Clustered Shading by Emil Persson](http://www.humus.name/Articles/PracticalClusteredShading.pdf)
 * [The rendering Technology of Detroit: Become Human by Ronan Marchalot](https://www.gdcvault.com/play/1025420/Cluster-Forward-Rendering-and-Anti)
 * [Forward+: Bringing Deferred Lighting to the Next Level by Takahiro Harada, Jay McKee and Jason C. Yang](https://takahiroharada.files.wordpress.com/2015/04/forward_plus.pdf)
+* [Efficient virtual shadow maps for many lights by Ola Olsson et al.](http://www.cse.chalmers.se/~uffe/ClusteredWithShadows.pdf)
 
 
 
