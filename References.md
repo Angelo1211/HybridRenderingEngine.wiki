@@ -169,7 +169,7 @@ Optimizations and Best Practices by Eric Young](http://on-demand.gputechconf.com
 
 ### 2.3 GPU architecture
 * [Life of a triangle](https://developer.nvidia.com/content/life-triangle-nvidias-logical-pipeline)
-* [Nvidia Turing CPU architecture](https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf_)
+* [Nvidia GPU Maxwell Architecture](https://developer.nvidia.com/maxwell-compute-architecture)
 * [A trip through the Graphics Pipeline 2011 - Fabian Giesen](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
 * [OpenGL Rendering Pipeline -  Song Ho Ahn ](http://www.songho.ca/opengl/gl_pipeline.html)
 
